@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supply-chain-optimizer"
+version = "1.0.0"
+description = "AI-powered supply chain optimization"
+requires-python = ">=3.9"
+authors = [{name = "Sainath Pattipati"}]
+dependencies = ["ortools>=9.0", "scipy>=1.7.0", "numpy>=1.21.0", "pandas>=1.3.0", "pydantic>=1.10.0", "networkx>=2.6.0"]
